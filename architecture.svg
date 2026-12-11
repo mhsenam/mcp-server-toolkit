@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" role="img" aria-label="How mcp-server-toolkit works">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#7dd3fc"/>
+    </marker>
+  </defs>
+  <style>
+    .box { fill:#1f2937; stroke:#4b5563; stroke-width:1.5; }
+    .t { fill:#f3f4f6; font-size:14px; font-weight:600; }
+    .s { fill:#9ca3af; font-size:12px; }
+    .arr { stroke:#7dd3fc; stroke-width:1.5; fill:none; marker-end:url(#a); }
+  </style>
+
+  <rect class="box" x="16" y="24" width="180" height="60" rx="10"/>
+  <text class="t" x="106" y="50" text-anchor="middle">MCP host</text>
+  <text class="s" x="106" y="70" text-anchor="middle">Claude Code · Inspector</text>
+
+  <rect class="box" x="252" y="24" width="150" height="60" rx="10"/>
+  <text class="t" x="327" y="50" text-anchor="middle">src/index.ts</text>
+  <text class="s" x="327" y="70" text-anchor="middle">stdio transport</text>
+
+  <rect class="box" x="458" y="24" width="286" height="60" rx="10"/>
+  <text class="t" x="601" y="50" text-anchor="middle">src/server.ts</text>
+  <text class="s" x="601" y="70" text-anchor="middle">4 tools · Zod validation</text>
+
+  <path class="arr" d="M196 54 H252"/>
+  <path class="arr" d="M402 54 H458"/>
+
+  <path class="arr" d="M601 84 V150 H131 V200"/>
+  <path class="arr" d="M601 84 V150 H381 V200"/>
+  <path class="arr" d="M601 84 V150 H630 V200"/>
+
+  <rect class="box" x="16" y="200" width="230" height="76" rx="10"/>
+  <text class="t" x="131" y="226" text-anchor="middle">src/db.ts</text>
+  <text class="s" x="131" y="246" text-anchor="middle">allow-listed tables only</text>
+  <text class="s" x="131" y="264" text-anchor="middle">Postgres, or in-memory demo</text>
+
+  <rect class="box" x="266" y="200" width="230" height="76" rx="10"/>
+  <text class="t" x="381" y="226" text-anchor="middle">src/tools/files.ts</text>
+  <text class="s" x="381" y="246" text-anchor="middle">search + read, sandboxed</text>
+  <text class="s" x="381" y="264" text-anchor="middle">stays inside WORKSPACE_DIR</text>
+
+  <rect class="box" x="516" y="200" width="228" height="76" rx="10"/>
+  <text class="t" x="630" y="226" text-anchor="middle">src/tools/fetchApi.ts</text>
+  <text class="s" x="630" y="246" text-anchor="middle">GET · https only</text>
+  <text class="s" x="630" y="264" text-anchor="middle">host allow-list · mock in demo</text>
+
+  <text class="s" x="380" y="312" text-anchor="middle">JSON-RPC over stdio · read-only by design · bad input gets a plain error, not a crash</text>
+</svg>
